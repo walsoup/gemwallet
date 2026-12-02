@@ -9,6 +9,15 @@
 *.aar
 *.ap_
 
+*.jks
+*.keystore
+.cxx/
+.externalNativeBuild/
+captures/
+.kotlin/
+local.properties
+
 # Local config
+.env
 .gemini/
 gha-creds-*.json
